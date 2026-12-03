@@ -1,0 +1,2719 @@
+{
+ "start": "2026-12-03T04:24:53.369Z",
+ "round": 2,
+ "idle": 0,
+ "errors": 0,
+ "status": "done",
+ "history": [
+  {
+   "at": "2026-12-03T04:27:16.453Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 46,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-03T04:43:19.152Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 66,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "round 2 of 3: 66 FAILs remain:"
+  },
+  {
+   "at": "2026-12-03T04:43:37.503Z",
+   "mode": "done",
+   "status": "done",
+   "reason": "O usuário pediu explicitamente: 'adicione que quando a pessoa scrolla o mouse as coisas vão aparecendo com uma animação suave'. As fotos da oficina, o número e ",
+   "round": 2
+  },
+  {
+   "at": "2026-12-03T04:43:43.448Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "no build is active here",
+   "stopHookActive": true
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "service",
+  "category": "retífica de motores",
+  "primary": "Falar no WhatsApp",
+  "rounds": 3,
+  "start": "2026-12-03T04:24:53.369Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "703f92a2a6b5f96d:b5679c78",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": "703f92a2a6b5f96d:b5679c78",
+ "fp": "703f92a2a6b5f96d",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "assets",
+    "where": "(the page)",
+    "msg": "the image assets/img/publico-mecanicas.webp did not load (404)",
+    "fix": "fix the path, or remove the reference",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "assets"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "spill",
+    "where": "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--ghost-dark \"Ver serviços\"",
+    "msg": "runs 68px past the left edge of the panel it sits on (div#hero-media > img)",
+    "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "spill"
+    ],
+    "wheres": [
+     "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--ghost-dark \"Ver serviços\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#para-quem > div.wrap > div.section__head \"Para quem atendemos Trabalhamos para que\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#para-quem > div.wrap > div.section__head \"Para quem atendemos Trabalhamos para que\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#servicos > div.wrap > div.section__head \"Motores de todos os portes Do carro de p\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > div.section__head \"Motores de todos os portes Do carro de p\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(1) \"Foto: motor-carros.webp Carros\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(1) \"Foto: motor-carros.webp Carros\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(2) \"Foto: motor-camionetes.webp Camionetes\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(2) \"Foto: motor-camionetes.webp Camionetes\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(3) \"Foto: motor-caminhoes.webp Caminhões\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(3) \"Foto: motor-caminhoes.webp Caminhões\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(4) \"Foto: motor-geradores.webp Geradores\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(4) \"Foto: motor-geradores.webp Geradores\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(5) \"Foto: motor-agricolas.webp Máquinas agrí\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(5) \"Foto: motor-agricolas.webp Máquinas agrí\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#estrutura > div.wrap > div.section__head.section__head--wide \"Tudo o que seu motor precisa para ser re\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#estrutura > div.wrap > div.section__head.section__head--wide \"Tudo o que seu motor precisa para ser re\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(1) \"Foto: durometro.webp Teste de durômetro \"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(1) \"Foto: durometro.webp Teste de durômetro \""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(2) \"Foto: magnaflux.webp Teste de Magnaflux \"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(2) \"Foto: magnaflux.webp Teste de Magnaflux \""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(3) \"Foto: estanqueidade.webp Teste de estanq\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(3) \"Foto: estanqueidade.webp Teste de estanq\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > div.section__head \"Do primeiro contato ao motor pronto Você\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > div.section__head \"Do primeiro contato ao motor pronto Você\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(1) \"1 Atendimento Você fala com um vendedor \"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(1) \"1 Atendimento Você fala com um vendedor \""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(2) \"2 Recepção de serviço O motor dá entrada\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(2) \"2 Recepção de serviço O motor dá entrada\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(3) \"3 Limpeza As peças são limpas para a aná\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(3) \"3 Limpeza As peças são limpas para a aná\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(4) \"4 Relatório dimensional Cada peça é medi\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(4) \"4 Relatório dimensional Cada peça é medi\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(5) \"5 Orçamento O vendedor elabora o orçamen\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(5) \"5 Orçamento O vendedor elabora o orçamen\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(6) \"6 Aprovação Você aprova o orçamento.\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(6) \"6 Aprovação Você aprova o orçamento.\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(7) \"7 Serviço A retífica começa.\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(7) \"7 Serviço A retífica começa.\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#como-funciona > div.wrap > div.section__cta \"Começar pelo atendimento\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > div.section__cta \"Começar pelo atendimento\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#por-que > div.wrap > div.years \"37 37 anos retificando motores\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#por-que > div.wrap > div.years \"37 37 anos retificando motores\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(1) \"Vendedores técnicos Quem te atende enten\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(1) \"Vendedores técnicos Quem te atende enten\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(2) \"Qualidade em cada etapa Testes e medição\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(2) \"Qualidade em cada etapa Testes e medição\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(3) \"Custo acessível Preço justo para quem de\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(3) \"Custo acessível Preço justo para quem de\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#depoimentos > div.wrap > div.section__head \"O que dizem os clientes Avaliações deixa\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#depoimentos > div.wrap > div.section__head \"O que dizem os clientes Avaliações deixa\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(1) \"Ótimo serviço, preço justo, confiança, q\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(1) \"Ótimo serviço, preço justo, confiança, q\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(2) \"Excelente atendimento, compromisso com a\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(2) \"Excelente atendimento, compromisso com a\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(3) \"Excelente atendimento, recepção muito re\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(3) \"Excelente atendimento, recepção muito re\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(4) \"Atendimento ótimo, pessoal super compete\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(4) \"Atendimento ótimo, pessoal super compete\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#depoimentos > div.wrap > div.section__cta \"Ver todas as avaliações no Google\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#depoimentos > div.wrap > div.section__cta \"Ver todas as avaliações no Google\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "h2#contato-title \"Fale com um vendedor técnico agora\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "h2#contato-title \"Fale com um vendedor técnico agora\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#contato > div.wrap.contact > div.contact__main > p.contact__lead \"Conte qual é o motor e o que está aconte\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#contato > div.wrap.contact > div.contact__main > p.contact__lead \"Conte qual é o motor e o que está aconte\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#contato > div.wrap.contact > div.contact__main > h3.contact__sub \"Ou fale direto com um vendedor\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#contato > div.wrap.contact > div.contact__main > h3.contact__sub \"Ou fale direto com um vendedor\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "section#contato > div.wrap.contact > aside.contact__info > ul.info \"Endereço TROCAR: Rua, número – Bairro Ci\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "section#contato > div.wrap.contact > aside.contact__info > ul.info \"Endereço TROCAR: Rua, número – Bairro Ci\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "ul#vendedores \"TROCAR: Nome do vendedor Vendedor técnic\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "ul#vendedores \"TROCAR: Nome do vendedor Vendedor técnic\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div#mapa \"Mapa do Google aparece aqui\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div#mapa \"Mapa do Google aparece aqui\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "footer.footer > div.wrap.footer__grid > div.footer__brand \"Retífica de motores de carros, camionete\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "footer.footer > div.wrap.footer__grid > div.footer__brand \"Retífica de motores de carros, camionete\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "footer.footer > div.wrap.footer__grid > nav.footer__col \"MENU Serviços Como funciona Estrutura Pa\"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "footer.footer > div.wrap.footer__grid > nav.footer__col \"MENU Serviços Como funciona Estrutura Pa\""
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "footer.footer > div.wrap.footer__grid > div.footer__col \"CONTATO WhatsApp TROCAR: (00) 0000-0000 \"",
+    "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "footer.footer > div.wrap.footer__grid > div.footer__col \"CONTATO WhatsApp TROCAR: (00) 0000-0000 \""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#como-funciona \"Do primeiro contato ao motor pronto\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#como-funciona \"Do primeiro contato ao motor pronto\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#por-que \"37 anos retificando motores\"",
+    "msg": "pictures, effects and mocks cover 10% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#por-que \"37 anos retificando motores\""
+    ]
+   },
+   {
+    "check": "card-layout",
+    "where": "section#para-quem > div.wrap > div.audience \"Foto: publico-mecanicas.webp Mecânicas S\"",
+    "msg": "4 of 4 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+    "fix": "a card layout at most twice on a page: build the other sections another way",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "card-layout"
+    ],
+    "wheres": [
+     "section#para-quem > div.wrap > div.audience \"Foto: publico-mecanicas.webp Mecânicas S\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(the page)",
+    "msg": "3 button styles on the page: pill, fill gradient x10 (\"Falar no WhatsApp\"); pill, outline #ffffff x1 (\"Ver serviços\"); pill, outline #176bdf x1 (\"Ver todas as avaliações no Google\")",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\"",
+    "msg": "one button style (pill, fill gradient) in 4 heights: 44, 48, 54, 62px (\"Chamar no WhatsApp\" 62px, \"WhatsApp\" 44px)",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#para-quem-title \"Para quem atendemos\"",
+    "msg": "\"Para quem atendemos\" names no product, part, place or section (21 headings like it; at most one brand line per page) (and 20 more like it: \"Camionetes\", \"Caminhões\", \"Geradores\", \"Máquinas agrícolas\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#para-quem-title \"Para quem atendemos\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "header#topo > div.wrap.site-header__row > a.btn.btn--grad \"Falar no WhatsApp\"",
+    "msg": "body text over a effect reads at 2.9:1 at its worst tenth (needs 4.5:1) (and 9 more like it: \"Pedir orçamento\", \"Pedir orçamento\", \"Pedir orçamento\", \"Pedir orçamento\", ...)",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "header#topo > div.wrap.site-header__row > a.btn.btn--grad \"Falar no WhatsApp\""
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--grad \"Falar com um vendedor no WhatsApp\"",
+    "msg": "body text over a effect reads at 2.8:1 at its worst tenth (needs 4.5:1), on a busy ground",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--grad \"Falar com um vendedor no WhatsApp\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#servicos > div.wrap > div.section__head > p \"Do carro de passeio à máquina agrícola, \"",
+    "msg": "body text in #4a5468 on #f2f5fa reads 6.96:1 (needs 7:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#servicos > div.wrap > div.section__head > p \"Do carro de passeio à máquina agrícola, \""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "header#topo > div.wrap.site-header__row > a.brand:nth-of-type(1) \"Retificadora Trindade, voltar ao início\"",
+    "msg": "Tab stop 2, a \"Retificadora Trindade, voltar ao início\": its focus change is faint: 2.53:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "header#topo > div.wrap.site-header__row > a.brand:nth-of-type(1) \"Retificadora Trindade, voltar ao início\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "header#topo > div.wrap.site-header__row > a.btn.btn--grad:nth-of-type(2) \"Falar no WhatsApp\"",
+    "msg": "Tab stop 8, a \"Falar no WhatsApp\": its focus change is faint: 2.53:1 against the ground, 3:1 needed",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "header#topo > div.wrap.site-header__row > a.btn.btn--grad:nth-of-type(2) \"Falar no WhatsApp\""
+    ]
+   },
+   {
+    "check": "focus-visible",
+    "where": "div.audience:nth-of-type(2) > article.audience__card:nth-of-type(1) > div.audience__body:nth-of-type(2) > a.btn.btn--grad \"Pedir orçamento\"",
+    "msg": "Tab stop 11, a \"Pedir orçamento\": the focus lands on something you cannot see",
+    "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "focus-visible"
+    ],
+    "wheres": [
+     "div.audience:nth-of-type(2) > article.audience__card:nth-of-type(1) > div.audience__body:nth-of-type(2) > a.btn.btn--grad \"Pedir orçamento\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.footer \"Retífica de motores de carros, camionete\"",
+    "msg": "the section is 492px tall (0.5 screens), 408px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.footer \"Retífica de motores de carros, camionete\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#contato \"Fale com um vendedor técnico agora Conte\"",
+    "msg": "the screen at scroll 6792px (the top of section 9) shows 408px of section 8 and the content of 2 sections, over 24px each beside section 9: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#contato \"Fale com um vendedor técnico agora Conte\"",
+     "#contato section.section.section--white \"Fale com um vendedor técnico ago\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip-link \"Pular para o conteúdo\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.skip-link \"Pular para o conteúdo\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.footer \"Retífica de motores de carros, camionete\"",
+    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.footer \"Retífica de motores de carros, camionete\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#hero-media",
+    "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index 1, not 0 (and 2 more like it: \"Retífica de motores há m\", \"Retífica de motores de c\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#hero-media"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div#hero-media > img \"Motor a combustão iluminado em azul sobr\"",
+    "msg": "\"Motor a combustão iluminado em a\" runs 576-1440px, outside the container lines of section 1 at 120-1320px: full width is for background layers and grounds only (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div#hero-media > img \"Motor a combustão iluminado em azul sobr\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "ul.info > li:nth-of-type(1) > div > strong \"Endereço\"",
+    "msg": "3 text blocks start on a left line at x 870, 750px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Horário de funcionamento\", \"Telefone\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "ul.info > li:nth-of-type(1) > div > strong \"Endereço\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "ul#vendedores > li.seller:nth-of-type(1) \"TROCAR: Nome do vendedor Vendedor técnic\"",
+    "msg": "2 text blocks start on a left line at x 135, 15px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"TROCAR: Nome do vendedor Vendedo\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "ul#vendedores > li.seller:nth-of-type(1) \"TROCAR: Nome do vendedor Vendedor técnic\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "div#hero-media > img \"Motor a combustão iluminado em azul sobr\"",
+    "msg": "\"Motor a combustão iluminado em a\" ends at 1440px, past the container's right line at 1320px (SR-7)",
+    "fix": "end it at the container's right line",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "div#hero-media > img \"Motor a combustão iluminado em azul sobr\""
+    ]
+   },
+   {
+    "check": "button-styles",
+    "where": "(one screen)",
+    "msg": "3 button styles on one screen: pill, fill gradient (\"Chamar no WhatsApp\"); pill, outline #ffffff (\"Ligar\"); pill, outline #176bdf (\"Ver todas as avaliações no Google\"); the odd one out: \"Ver todas as avaliações no Google\"",
+    "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "button-styles"
+    ],
+    "wheres": [
+     "(one screen)"
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "section#como-funciona > div.wrap > div.section__cta > a.btn.btn--grad \"Começar pelo atendimento\"",
+    "msg": "body text over a effect reads at 3.4:1 at its worst tenth (needs 4.5:1), on a busy ground (and 1 more like it: \"Mapa do Google aparece a\")",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "section#como-funciona > div.wrap > div.section__cta > a.btn.btn--grad \"Começar pelo atendimento\""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#inicio / section#para-quem",
+    "msg": "256px between these sections, +78% against the median 144px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#inicio / section#para-quem"
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "div.wrap > ul.engines > li.engines__item \"Foto: motor-camionetes.webp Camionetes\"",
+    "msg": "at 320px wide it runs 3px past the screen's right edge (the page is 323px wide and scrolls sideways)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "div.wrap > ul.engines > li.engines__item \"Foto: motor-camionetes.webp Camionetes\""
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "div.wrap > ul.engines > li.engines__item \"Foto: motor-geradores.webp Geradores\"",
+    "msg": "at 320px wide it runs 3px past the screen's right edge (the page is 323px wide and scrolls sideways)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "div.wrap > ul.engines > li.engines__item \"Foto: motor-geradores.webp Geradores\""
+    ]
+   },
+   {
+    "check": "off-viewport",
+    "where": "div.wrap > ul.engines > li.engines__item \"Foto: motor-agricolas.webp Máquinas agrí\"",
+    "msg": "at 320px wide it runs 3px past the screen's right edge (the page is 323px wide and scrolls sideways)",
+    "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+    "widths": [
+     320
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-viewport"
+    ],
+    "wheres": [
+     "div.wrap > ul.engines > li.engines__item \"Foto: motor-agricolas.webp Máquinas agrí\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#para-quem section.section.section--white \"Para quem atendemos Trabalhamos \"",
+    "msg": "2150px, 2.55 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#para-quem section.section.section--white \"Para quem atendemos Trabalhamos \""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "no-visual",
+    "where": "section#contato \"Fale com um vendedor técnico agora\"",
+    "msg": "pictures, effects and mocks cover 19% of this section; a feature section needs a visual (about 25% or more)",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "header#topo > div.wrap.site-header__row > a.btn.btn--grad \"Falar no WhatsApp\"",
+    "msg": "\"Falar no WhatsApp\" does not start with a verb (book, buy, try, start, get, see...) (and 7 more like it: \"Falar com um vendedor no\", \"Ver serviços\", \"Pedir orçamento\", \"Começar pelo atendimento\", ...)",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-buttons",
+    "where": "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--grad \"Falar com um vendedor no WhatsApp\"",
+    "msg": "\"Falar com um vendedor no WhatsApp\" is 6 words (1 to 5) (and 1 more like it: \"Ver todas as avaliações \")",
+    "fix": "label buttons with a verb and what the visitor gets (\"Book a room\", \"Start free trial\")",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "header#topo > div.wrap.site-header__row > a.btn.btn--grad \"Falar no WhatsApp\"",
+    "msg": "2 labels for one target /55PLACEHOLDER?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20ret%C3%ADfica.: \"Falar no WhatsApp\", \"Chamar no WhatsApp\"",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Falar no WhatsApp\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#contato / footer.footer",
+    "msg": "187px between these sections, -45% against the median 340px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#estrutura / section#como-funciona",
+    "msg": "uneven space at the edge of a band: 218px outside its edge, 107px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-family",
+    "where": "header#topo",
+    "msg": "the nav changes form as the page scrolls: its fill changes from none to #010a1d",
+    "fix": "keep one nav on every screen: the same bar, fill, links and type",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > ul.nav__list > li:nth-of-type(1) > a \"Serviços\"",
+    "msg": "\"Serviços\" opens a section headed \"Motores de todos os portes\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > ul.nav__list > li:nth-of-type(2) > a \"Como funciona\"",
+    "msg": "\"Como funciona\" opens a section headed \"Do primeiro contato ao motor pronto\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > ul.nav__list > li:nth-of-type(3) > a \"Estrutura\"",
+    "msg": "\"Estrutura\" opens a section headed \"Tudo o que seu motor precisa para ser retificado, \"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#menu > ul.nav__list > li:nth-of-type(5) > a \"Contato\"",
+    "msg": "\"Contato\" opens a section headed \"Fale com um vendedor técnico agora\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "orphan",
+    "where": "div.wrap > div.reviews > figure.review:nth-of-type(3) > figcaption.review__who \"Luis Marafon Avaliação no Google · jun. \"",
+    "msg": "its last line holds only \"2022\" (and 1 more like it: \"C Claiton Menezes Avalia\")",
+    "fix": "rebalance the text (text-wrap: pretty, or a shorter line) so the last line holds more than one short word",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header#topo",
+    "msg": "the nav stays on screen with 5 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "grounds",
+    "where": "section#estrutura \"Tudo o que seu motor precisa para ser re\"",
+    "msg": "4 flat grounds across the page (#010a1d section x3, #ffffff section x3, #f2f5fa section x2, #05142e section): three at most (the base, a surface, an inverse)",
+    "fix": "three flat grounds at most (the base, one surface, one inverse): lay the other bands on one of them",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#inicio \"Retífica de motores há mais de 37 anos\"",
+    "msg": "40% of the section is empty: 176px above its first content, 192px under its last (img), in its 900px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "empty-area",
+    "where": "section#por-que \"37 anos retificando motores\"",
+    "msg": "46% of the section is empty: 48px above its first content, 80px under its last (p), 28% beside content that covers under half the container, in its 702px of rows (WARN over 35%, FAIL over 50%)",
+    "fix": "fill the section: a picture or a second column beside the words, or more of its own content; the section stays one or two screens tall (T-height)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "a.skip-link:nth-of-type(1) \"Pular para o conteúdo\"",
+    "msg": "the first Tab stop is \"Pular para o conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#como-funciona \"Do primeiro contato ao motor pronto Você\"",
+    "msg": "the content fills 51.6% of the section's height (465 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-air",
+    "where": "section#servicos \"Motores de todos os portes Do carro de p\"",
+    "msg": "the content fills 54.8% of the section's height (493 of 900px): 55% or more (40% WARN) (SR-3)",
+    "fix": "fill the section to 55%: more content, a picture or a background layer, or merge it into the section above as its last block",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "button#menu-toggle",
+    "msg": "the nav is lopsided: its last item ends 12px inside the content's edge (370px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#estrutura \"Tudo o que seu motor precisa para ser re\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#por-que / section#depoimentos",
+    "msg": "203px between these sections, +41% against the median 144px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#servicos > div.wrap > ul.engines \"Foto: motor-carros.webp Carros\"",
+    "msg": "the rows sit 12px apart, about as close as a picture to its own caption (10px): a caption reads with the row below",
+    "fix": "set the gap between rows at twice the gap between a picture and its caption or more",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "div#hero-media > img \"hero-final.jpg\"",
+    "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: hero-final.jpg is 1280px (176 KB) for a 390px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-stat-strip",
+    "msg": "stat strip x1",
+    "fix": "a strip only of figures the brief gives (a price, hours, a count); otherwise put each number in the sentence it proves, or leave it out (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"1 / 2 / 3 / 4 / 5 / 6...\"",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 133,
+   "layout": 13
+  }
+ },
+ "open": [
+  {
+   "check": "assets",
+   "where": "(the page)",
+   "msg": "the image assets/img/publico-mecanicas.webp did not load (404)",
+   "fix": "fix the path, or remove the reference",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "assets"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#para-quem > div.wrap > div.section__head \"Para quem atendemos Trabalhamos para que\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#para-quem > div.wrap > div.section__head \"Para quem atendemos Trabalhamos para que\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#servicos > div.wrap > div.section__head \"Motores de todos os portes Do carro de p\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > div.section__head \"Motores de todos os portes Do carro de p\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(1) \"Foto: motor-carros.webp Carros\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(1) \"Foto: motor-carros.webp Carros\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(2) \"Foto: motor-camionetes.webp Camionetes\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(2) \"Foto: motor-camionetes.webp Camionetes\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(3) \"Foto: motor-caminhoes.webp Caminhões\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(3) \"Foto: motor-caminhoes.webp Caminhões\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(4) \"Foto: motor-geradores.webp Geradores\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(4) \"Foto: motor-geradores.webp Geradores\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(5) \"Foto: motor-agricolas.webp Máquinas agrí\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > ul.engines > li.engines__item:nth-of-type(5) \"Foto: motor-agricolas.webp Máquinas agrí\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#estrutura > div.wrap > div.section__head.section__head--wide \"Tudo o que seu motor precisa para ser re\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#estrutura > div.wrap > div.section__head.section__head--wide \"Tudo o que seu motor precisa para ser re\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(1) \"Foto: durometro.webp Teste de durômetro \"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(1) \"Foto: durometro.webp Teste de durômetro \""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(2) \"Foto: magnaflux.webp Teste de Magnaflux \"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(2) \"Foto: magnaflux.webp Teste de Magnaflux \""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(3) \"Foto: estanqueidade.webp Teste de estanq\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#estrutura > div.wrap > div.tests > article.tests__item:nth-of-type(3) \"Foto: estanqueidade.webp Teste de estanq\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > div.section__head \"Do primeiro contato ao motor pronto Você\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > div.section__head \"Do primeiro contato ao motor pronto Você\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(1) \"1 Atendimento Você fala com um vendedor \"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(1) \"1 Atendimento Você fala com um vendedor \""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(2) \"2 Recepção de serviço O motor dá entrada\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(2) \"2 Recepção de serviço O motor dá entrada\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(3) \"3 Limpeza As peças são limpas para a aná\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(3) \"3 Limpeza As peças são limpas para a aná\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(4) \"4 Relatório dimensional Cada peça é medi\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(4) \"4 Relatório dimensional Cada peça é medi\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(5) \"5 Orçamento O vendedor elabora o orçamen\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(5) \"5 Orçamento O vendedor elabora o orçamen\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(6) \"6 Aprovação Você aprova o orçamento.\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(6) \"6 Aprovação Você aprova o orçamento.\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(7) \"7 Serviço A retífica começa.\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > ol.steps > li.steps__item:nth-of-type(7) \"7 Serviço A retífica começa.\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#como-funciona > div.wrap > div.section__cta \"Começar pelo atendimento\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > div.section__cta \"Começar pelo atendimento\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#por-que > div.wrap > div.years \"37 37 anos retificando motores\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#por-que > div.wrap > div.years \"37 37 anos retificando motores\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(1) \"Vendedores técnicos Quem te atende enten\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(1) \"Vendedores técnicos Quem te atende enten\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(2) \"Qualidade em cada etapa Testes e medição\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(2) \"Qualidade em cada etapa Testes e medição\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(3) \"Custo acessível Preço justo para quem de\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#por-que > div.wrap > ul.reasons > li.reasons__item:nth-of-type(3) \"Custo acessível Preço justo para quem de\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#depoimentos > div.wrap > div.section__head \"O que dizem os clientes Avaliações deixa\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#depoimentos > div.wrap > div.section__head \"O que dizem os clientes Avaliações deixa\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(1) \"Ótimo serviço, preço justo, confiança, q\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(1) \"Ótimo serviço, preço justo, confiança, q\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(2) \"Excelente atendimento, compromisso com a\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(2) \"Excelente atendimento, compromisso com a\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(3) \"Excelente atendimento, recepção muito re\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(3) \"Excelente atendimento, recepção muito re\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(4) \"Atendimento ótimo, pessoal super compete\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#depoimentos > div.wrap > div.reviews > figure.review:nth-of-type(4) \"Atendimento ótimo, pessoal super compete\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#depoimentos > div.wrap > div.section__cta \"Ver todas as avaliações no Google\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#depoimentos > div.wrap > div.section__cta \"Ver todas as avaliações no Google\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "h2#contato-title \"Fale com um vendedor técnico agora\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "h2#contato-title \"Fale com um vendedor técnico agora\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#contato > div.wrap.contact > div.contact__main > p.contact__lead \"Conte qual é o motor e o que está aconte\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#contato > div.wrap.contact > div.contact__main > p.contact__lead \"Conte qual é o motor e o que está aconte\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#contato > div.wrap.contact > div.contact__main > h3.contact__sub \"Ou fale direto com um vendedor\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#contato > div.wrap.contact > div.contact__main > h3.contact__sub \"Ou fale direto com um vendedor\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "section#contato > div.wrap.contact > aside.contact__info > ul.info \"Endereço TROCAR: Rua, número – Bairro Ci\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "section#contato > div.wrap.contact > aside.contact__info > ul.info \"Endereço TROCAR: Rua, número – Bairro Ci\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "ul#vendedores \"TROCAR: Nome do vendedor Vendedor técnic\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "ul#vendedores \"TROCAR: Nome do vendedor Vendedor técnic\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div#mapa \"Mapa do Google aparece aqui\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div#mapa \"Mapa do Google aparece aqui\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "footer.footer > div.wrap.footer__grid > div.footer__brand \"Retífica de motores de carros, camionete\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "footer.footer > div.wrap.footer__grid > div.footer__brand \"Retífica de motores de carros, camionete\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "footer.footer > div.wrap.footer__grid > nav.footer__col \"MENU Serviços Como funciona Estrutura Pa\"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "footer.footer > div.wrap.footer__grid > nav.footer__col \"MENU Serviços Como funciona Estrutura Pa\""
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "footer.footer > div.wrap.footer__grid > div.footer__col \"CONTATO WhatsApp TROCAR: (00) 0000-0000 \"",
+   "msg": "starts \"opacity\" (0.7 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "footer.footer > div.wrap.footer__grid > div.footer__col \"CONTATO WhatsApp TROCAR: (00) 0000-0000 \""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#por-que \"37 anos retificando motores\"",
+   "msg": "pictures, effects and mocks cover 10% of this section; a feature section needs a visual (about 25% or more)",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#por-que \"37 anos retificando motores\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\"",
+   "msg": "one button style (pill, fill gradient) in 4 heights: 44, 48, 54, 62px (\"Chamar no WhatsApp\" 62px, \"WhatsApp\" 44px)",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "section#contato > div.wrap.contact > div.contact__main > a.btn.btn--grad \"Chamar no WhatsApp\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#para-quem-title \"Para quem atendemos\"",
+   "msg": "\"Para quem atendemos\" names no product, part, place or section (21 headings like it; at most one brand line per page) (and 20 more like it: \"Camionetes\", \"Caminhões\", \"Geradores\", \"Máquinas agrícolas\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#para-quem-title \"Para quem atendemos\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "header#topo > div.wrap.site-header__row > a.btn.btn--grad \"Falar no WhatsApp\"",
+   "msg": "body text over a effect reads at 2.9:1 at its worst tenth (needs 4.5:1) (and 9 more like it: \"Pedir orçamento\", \"Pedir orçamento\", \"Pedir orçamento\", \"Pedir orçamento\", ...)",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "header#topo > div.wrap.site-header__row > a.btn.btn--grad \"Falar no WhatsApp\""
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--grad \"Falar com um vendedor no WhatsApp\"",
+   "msg": "body text over a effect reads at 2.8:1 at its worst tenth (needs 4.5:1), on a busy ground",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--grad \"Falar com um vendedor no WhatsApp\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#servicos > div.wrap > div.section__head > p \"Do carro de passeio à máquina agrícola, \"",
+   "msg": "body text in #4a5468 on #f2f5fa reads 6.96:1 (needs 7:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#servicos > div.wrap > div.section__head > p \"Do carro de passeio à máquina agrícola, \""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "header#topo > div.wrap.site-header__row > a.brand:nth-of-type(1) \"Retificadora Trindade, voltar ao início\"",
+   "msg": "Tab stop 2, a \"Retificadora Trindade, voltar ao início\": its focus change is faint: 2.53:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "header#topo > div.wrap.site-header__row > a.brand:nth-of-type(1) \"Retificadora Trindade, voltar ao início\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "header#topo > div.wrap.site-header__row > a.btn.btn--grad:nth-of-type(2) \"Falar no WhatsApp\"",
+   "msg": "Tab stop 8, a \"Falar no WhatsApp\": its focus change is faint: 2.53:1 against the ground, 3:1 needed",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "header#topo > div.wrap.site-header__row > a.btn.btn--grad:nth-of-type(2) \"Falar no WhatsApp\""
+   ]
+  },
+  {
+   "check": "focus-visible",
+   "where": "div.audience:nth-of-type(2) > article.audience__card:nth-of-type(1) > div.audience__body:nth-of-type(2) > a.btn.btn--grad \"Pedir orçamento\"",
+   "msg": "Tab stop 11, a \"Pedir orçamento\": the focus lands on something you cannot see",
+   "fix": "keep the kit's ring (system.css :focus-visible, 2px in --action, there at once); a control that hides itself shows on focus",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "focus-visible"
+   ],
+   "wheres": [
+    "div.audience:nth-of-type(2) > article.audience__card:nth-of-type(1) > div.audience__body:nth-of-type(2) > a.btn.btn--grad \"Pedir orçamento\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.footer \"Retífica de motores de carros, camionete\"",
+   "msg": "the section is 492px tall (0.5 screens), 408px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.footer \"Retífica de motores de carros, camionete\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#contato \"Fale com um vendedor técnico agora Conte\"",
+   "msg": "the screen at scroll 6792px (the top of section 9) shows 408px of section 8 and the content of 2 sections, over 24px each beside section 9: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#contato \"Fale com um vendedor técnico agora Conte\"",
+    "#contato section.section.section--white \"Fale com um vendedor técnico ago\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.skip-link \"Pular para o conteúdo\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.skip-link \"Pular para o conteúdo\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.footer \"Retífica de motores de carros, camionete\"",
+   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.footer \"Retífica de motores de carros, camionete\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#hero-media",
+   "msg": "a child of section 1 beside its .wrap is no valid background layer: not img, picture, video or canvas; does not span the screen from 0 to 1440px; z-index 1, not 0 (and 2 more like it: \"Retífica de motores há m\", \"Retífica de motores de c\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#hero-media"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div#hero-media > img \"Motor a combustão iluminado em azul sobr\"",
+   "msg": "\"Motor a combustão iluminado em a\" runs 576-1440px, outside the container lines of section 1 at 120-1320px: full width is for background layers and grounds only (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div#hero-media > img \"Motor a combustão iluminado em azul sobr\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "ul.info > li:nth-of-type(1) > div > strong \"Endereço\"",
+   "msg": "3 text blocks start on a left line at x 870, 750px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Horário de funcionamento\", \"Telefone\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "ul.info > li:nth-of-type(1) > div > strong \"Endereço\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "ul#vendedores > li.seller:nth-of-type(1) \"TROCAR: Nome do vendedor Vendedor técnic\"",
+   "msg": "2 text blocks start on a left line at x 135, 15px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"TROCAR: Nome do vendedor Vendedo\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "ul#vendedores > li.seller:nth-of-type(1) \"TROCAR: Nome do vendedor Vendedor técnic\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "div#hero-media > img \"Motor a combustão iluminado em azul sobr\"",
+   "msg": "\"Motor a combustão iluminado em a\" ends at 1440px, past the container's right line at 1320px (SR-7)",
+   "fix": "end it at the container's right line",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "div#hero-media > img \"Motor a combustão iluminado em azul sobr\""
+   ]
+  },
+  {
+   "check": "button-styles",
+   "where": "(one screen)",
+   "msg": "3 button styles on one screen: pill, fill gradient (\"Chamar no WhatsApp\"); pill, outline #ffffff (\"Ligar\"); pill, outline #176bdf (\"Ver todas as avaliações no Google\"); the odd one out: \"Ver todas as avaliações no Google\"",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(one screen)"
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "section#como-funciona > div.wrap > div.section__cta > a.btn.btn--grad \"Começar pelo atendimento\"",
+   "msg": "body text over a effect reads at 3.4:1 at its worst tenth (needs 4.5:1), on a busy ground (and 1 more like it: \"Mapa do Google aparece a\")",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "section#como-funciona > div.wrap > div.section__cta > a.btn.btn--grad \"Começar pelo atendimento\""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#inicio / section#para-quem",
+   "msg": "256px between these sections, +78% against the median 144px of gaps at a change of ground",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#inicio / section#para-quem"
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "div.wrap > ul.engines > li.engines__item \"Foto: motor-camionetes.webp Camionetes\"",
+   "msg": "at 320px wide it runs 3px past the screen's right edge (the page is 323px wide and scrolls sideways)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "div.wrap > ul.engines > li.engines__item \"Foto: motor-camionetes.webp Camionetes\""
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "div.wrap > ul.engines > li.engines__item \"Foto: motor-geradores.webp Geradores\"",
+   "msg": "at 320px wide it runs 3px past the screen's right edge (the page is 323px wide and scrolls sideways)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "div.wrap > ul.engines > li.engines__item \"Foto: motor-geradores.webp Geradores\""
+   ]
+  },
+  {
+   "check": "off-viewport",
+   "where": "div.wrap > ul.engines > li.engines__item \"Foto: motor-agricolas.webp Máquinas agrí\"",
+   "msg": "at 320px wide it runs 3px past the screen's right edge (the page is 323px wide and scrolls sideways)",
+   "fix": "keep it inside the screen at this width: let it shrink, wrap or stack",
+   "widths": [
+    320
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-viewport"
+   ],
+   "wheres": [
+    "div.wrap > ul.engines > li.engines__item \"Foto: motor-agricolas.webp Máquinas agrí\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#para-quem section.section.section--white \"Para quem atendemos Trabalhamos \"",
+   "msg": "2150px, 2.55 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#para-quem section.section.section--white \"Para quem atendemos Trabalhamos \""
+   ]
+  }
+ ],
+ "waived": [
+  {
+   "check": "spill",
+   "where": "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--ghost-dark \"Ver serviços\"",
+   "msg": "runs 68px past the left edge of the panel it sits on (div#hero-media > img)",
+   "fix": "keep the box inside the panel it starts on: shrink it, or grow the panel to hold it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "spill"
+   ],
+   "wheres": [
+    "div.wrap.hero__inner > div.hero__text > div.hero__actions > a.btn.btn--ghost-dark \"Ver serviços\""
+   ],
+   "reason": "O briefing fixa a imagem do hero em 60% da largura na metade direita; a borda esquerda dela é transparente pela máscara radial pedida, então o botão não fica sobre a foto visível."
+  },
+  {
+   "check": "no-visual",
+   "where": "section#como-funciona \"Do primeiro contato ao motor pronto\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#como-funciona \"Do primeiro contato ao motor pronto\""
+   ],
+   "reason": "O briefing pede para esta seção uma linha do tempo de 7 etapas, sem foto."
+  },
+  {
+   "check": "card-layout",
+   "where": "section#para-quem > div.wrap > div.audience \"Foto: publico-mecanicas.webp Mecânicas S\"",
+   "msg": "4 of 4 cards drawn one way (one panel, ground, placement and fragment): copies of one card",
+   "fix": "a card layout at most twice on a page: build the other sections another way",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "card-layout"
+   ],
+   "wheres": [
+    "section#para-quem > div.wrap > div.audience \"Foto: publico-mecanicas.webp Mecânicas S\""
+   ],
+   "reason": "O briefing pede 4 cartões iguais (foto, frase e botão próprio de WhatsApp), um para cada público."
+  },
+  {
+   "check": "button-styles",
+   "where": "(the page)",
+   "msg": "3 button styles on the page: pill, fill gradient x10 (\"Falar no WhatsApp\"); pill, outline #ffffff x1 (\"Ver serviços\"); pill, outline #176bdf x1 (\"Ver todas as avaliações no Google\")",
+   "fix": "one primary and one secondary button: one shape, one height per size, one label size",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "button-styles"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "O briefing define os três estilos: degradê para o principal, contorno branco em fundo escuro e contorno #176BDF em fundo claro."
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a service page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page service --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ],
+   "reason": "O briefing diz que a única animação grande é a abertura com vídeo e o movimento do hero; nada mais deve se mexer com a rolagem."
+  }
+ ],
+ "warnCount": 26,
+ "at": "2026-12-03T04:43:37.504Z",
+ "session": "8b38c0bb-27b1-43e0-b942-190e1361a37e",
+ "doneReason": "O usuário pediu explicitamente: 'adicione que quando a pessoa scrolla o mouse as coisas vão aparecendo com uma animação suave'. As fotos da oficina, o número e os contatos ainda vão ser enviados por ele."
+}

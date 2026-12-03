@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "retífica de motores",
+ "primary": "Falar no WhatsApp",
+ "rounds": 3,
+ "start": "2026-12-03T04:24:53.369Z",
+ "by": "gate.mjs --start"
+}

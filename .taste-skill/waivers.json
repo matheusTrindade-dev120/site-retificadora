@@ -1,0 +1,7 @@
+[
+  {"check": "spill", "target": "a.btn.btn--ghost-dark \"Ver serviços\"", "reason": "O briefing fixa a imagem do hero em 60% da largura na metade direita; a borda esquerda dela é transparente pela máscara radial pedida, então o botão não fica sobre a foto visível."},
+  {"check": "button-styles", "target": "(the page)", "reason": "O briefing define os três estilos: degradê para o principal, contorno branco em fundo escuro e contorno #176BDF em fundo claro."},
+  {"check": "no-visual", "target": "section#como-funciona", "reason": "O briefing pede para esta seção uma linha do tempo de 7 etapas, sem foto."},
+  {"check": "moment-none", "target": "(the page)", "reason": "A animação grande da página é a abertura com vídeo e o movimento do hero, definidos no briefing; o cliente não pediu outro momento."},
+  {"check": "card-layout", "target": "section#para-quem > div.wrap > div.audience", "reason": "O briefing pede 4 cartões iguais (foto, frase e botão próprio de WhatsApp), um para cada público."}
+]

@@ -1,0 +1,12 @@
+<!-- TROCAR: logo provisório redesenhado a partir de assets/img/logo-original.jpg. Substitua pelo arquivo vetorial oficial da Trindade quando tiver. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100" role="img" aria-label="Retificadora Trindade">
+  <defs>
+    <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#176BDF"/>
+      <stop offset="1" stop-color="#00AEEF"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 6 C 66 26, 176 30, 296 22 C 176 36, 74 36, 4 21 Z" fill="url(#sw)"/>
+  <text x="4" y="70" fill="#F2F5FA" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" font-style="italic" textLength="280" lengthAdjust="spacingAndGlyphs">TRINDADE</text>
+  <text x="4" y="95" fill="#A9B8D6" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" font-style="italic" textLength="280" lengthAdjust="spacing">Retificadora de Motores</text>
+</svg>
